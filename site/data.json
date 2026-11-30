@@ -1,5 +1,5 @@
 {
- "count": 132,
+ "count": 133,
  "topics": {
   "alignment": "AI alignment & safety",
   "robustness": "Robustness & evaluation",
@@ -826,6 +826,46 @@
    "bibtex": "@article{bucur2026reconfigured,\n  title    = {Reconfigured Boundaries: The Dynamics of Emotion Expression in Social-Media Users Reporting a Depression Diagnosis},\n  author   = {Bucur, Ana-Maria and Koosha, Tahmineh A. and Cosma, Adrian and Flek, Lucie and Shariatpanahi, Bita and Thanarajah, Sharmili Edwin and Bernhard, Felix P. and Rosso, Paolo and Jamalabadi, Hamidreza},\n  journal  = {Scientific Reports},\n  volume   = {16},\n  number   = {1},\n  pages    = {38309},\n  year     = {2026},\n  month    = nov,\n  doi      = {10.1038/s41598-026-71638-4},\n  url      = {https://www.nature.com/articles/s41598-026-71638-4},\n  note     = {Preprint: \"Vanishing Boundaries\" (PsyArXiv, 2024)},\n  keywords = {empathy, mental-health},\n}"
   },
   {
+   "key": "lechner2026rheumbench",
+   "type": "article",
+   "category": "journal",
+   "year": 2026,
+   "month": 11,
+   "title": "RheumBench: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology",
+   "authors": [
+    "Fabian Lechner",
+    "Jonathan Bamberger",
+    "Phillip Kremer",
+    "Jutta Richter",
+    "Matthias Schneider",
+    "Uta Kiltz",
+    "Sebastian Kuhn",
+    "Lucie Flek",
+    "Philipp Klemm",
+    "Axel J. Hueber",
+    "Martin Krusche",
+    "Hannah Labinsky",
+    "Johannes Knitza"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "lucie-flek"
+   ],
+   "venue": "Journal of Medical Systems",
+   "venueShort": "Journal of Medical Systems",
+   "keywords": [
+    "health",
+    "robustness"
+   ],
+   "links": {
+    "url": "https://link.springer.com/article/10.1007/s10916-026-02493-z",
+    "doi": "https://doi.org/10.1007/s10916-026-02493-z"
+   },
+   "note": "Preprint: Research Square, doi 10.21203/rs.3.rs-10825548/v1",
+   "bibtex": "@article{lechner2026rheumbench,\n  title    = {{RheumBench}: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology},\n  author   = {Lechner, Fabian and Bamberger, Jonathan and Kremer, Phillip and Richter, Jutta and Schneider, Matthias and Kiltz, Uta and Kuhn, Sebastian and Flek, Lucie and Klemm, Philipp and Hueber, Axel J. and Krusche, Martin and Labinsky, Hannah and Knitza, Johannes},\n  journal  = {Journal of Medical Systems},\n  volume   = {50},\n  number   = {1},\n  pages    = {166},\n  year     = {2026},\n  month    = nov,\n  doi      = {10.1007/s10916-026-02493-z},\n  url      = {https://link.springer.com/article/10.1007/s10916-026-02493-z},\n  note     = {Preprint: Research Square, doi 10.21203/rs.3.rs-10825548/v1},\n  keywords = {health, robustness},\n}"
+  },
+  {
    "key": "bechtle2026shapes",
    "type": "article",
    "category": "journal",
@@ -970,6 +1010,33 @@
    "bibtex": "@inproceedings{nie2026value,\n  title         = {From Value Conditioning to Behavioral Shift: Lightweight Value Alignment of {LLMs}},\n  author        = {Nie, Shangrui and Mai, Florian and Kaczér, David and Welch, Charles and Zhao, Zhixue and Flek, Lucie},\n  booktitle     = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages         = {38077--38103},\n  year          = {2026},\n  month         = oct,\n  address       = {Budapest, Hungary},\n  publisher     = {Association for Computational Linguistics},\n  doi           = {10.18653/2026.emnlp-main.1674},\n  url           = {https://aclanthology.org/2026.emnlp-main.1674/},\n  eprint        = {2508.11414},\n  archivePrefix = {arXiv},\n  abbr          = {EMNLP},\n  keywords      = {alignment},\n}"
   },
   {
+   "key": "saala2026measures",
+   "type": "inproceedings",
+   "category": "workshop",
+   "year": 2026,
+   "month": 10,
+   "title": "When Measures Become Targets: Construct Validity Failures in Uncertainty-Based Hallucination Detection",
+   "authors": [
+    "Timo Saala",
+    "Lucie Flek"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "lucie-flek"
+   ],
+   "venue": "Third Workshop on Uncertainty-Aware NLP (UncertaiNLP 2026) at EMNLP 2026",
+   "venueShort": "UncertaiNLP",
+   "keywords": [
+    "robustness"
+   ],
+   "links": {
+    "url": "https://openreview.net/forum?id=8jPa3nfKLL"
+   },
+   "note": "Non-archival",
+   "bibtex": "@inproceedings{saala2026measures,\n  title     = {When Measures Become Targets: Construct Validity Failures in Uncertainty-Based Hallucination Detection},\n  author    = {Saala, Timo and Flek, Lucie},\n  booktitle = {Third Workshop on Uncertainty-Aware {NLP} ({UncertaiNLP} 2026) at {EMNLP} 2026},\n  year      = {2026},\n  month     = oct,\n  url       = {https://openreview.net/forum?id=8jPa3nfKLL},\n  note      = {Non-archival},\n  category  = {workshop},\n  keywords  = {robustness},\n}"
+  },
+  {
    "key": "vetter2026data",
    "type": "inproceedings",
    "category": "workshop",
@@ -1035,46 +1102,6 @@
    },
    "note": "",
    "bibtex": "@misc{haselhorst2026detecting,\n  title         = {Detecting Hidden Behaviors in {LLMs} via Activation-matched Finetuning},\n  author        = {Haselhorst, Robin and Flek, Lucie and Mai, Florian},\n  year          = {2026},\n  month         = sep,\n  url           = {https://arxiv.org/abs/2609.00351},\n  eprint        = {2609.00351},\n  archivePrefix = {arXiv},\n  keywords      = {alignment},\n  code          = {https://github.com/RobinHaselhorst/activation-matched-finetuning/},\n}"
-  },
-  {
-   "key": "lechner2026rheumbench",
-   "type": "misc",
-   "category": "preprint",
-   "year": 2026,
-   "month": 9,
-   "title": "RheumBench: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology",
-   "authors": [
-    "Fabian Lechner",
-    "Jonathan Bamberger",
-    "Phillip Kremer",
-    "Jutta Richter",
-    "Matthias Schneider",
-    "Uta Kiltz",
-    "Sebastian Kuhn",
-    "Lucie Flek",
-    "Philipp Klemm",
-    "Axel J. Hueber",
-    "Martin Krusche",
-    "Hannah Labinsky",
-    "Johannes Knitza"
-   ],
-   "editors": [],
-   "labAuthors": [],
-   "members": [
-    "lucie-flek"
-   ],
-   "venue": "Research Square preprint",
-   "venueShort": "Preprint",
-   "keywords": [
-    "health",
-    "robustness"
-   ],
-   "links": {
-    "url": "https://www.researchsquare.com/article/rs-10825548/v1",
-    "doi": "https://doi.org/10.21203/rs.3.rs-10825548/v1"
-   },
-   "note": "",
-   "bibtex": "@misc{lechner2026rheumbench,\n  title        = {{RheumBench}: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology},\n  author       = {Lechner, Fabian and Bamberger, Jonathan and Kremer, Phillip and Richter, Jutta and Schneider, Matthias and Kiltz, Uta and Kuhn, Sebastian and Flek, Lucie and Klemm, Philipp and Hueber, Axel J. and Krusche, Martin and Labinsky, Hannah and Knitza, Johannes},\n  year         = {2026},\n  month        = sep,\n  howpublished = {Research Square preprint},\n  doi          = {10.21203/rs.3.rs-10825548/v1},\n  url          = {https://www.researchsquare.com/article/rs-10825548/v1},\n  keywords     = {health, robustness},\n}"
   },
   {
    "key": "schott2026learning",
