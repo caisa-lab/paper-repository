@@ -146,6 +146,14 @@ role = "researcher"
 groups = ["caisa"]
 status = "alumni"
 
+[[member]]
+name = "Waltteri Leinonen"
+role = "postdoc"
+groups = ["caisa"]  # group unverified
+status = "current"
+since = 2026  # May 2026, start date from the group's member database
+orcid = "0000-0002-1747-2544"
+
 # ------------------------------------------------------------------ PhD students
 [[member]]
 name = "David Kaczér"
