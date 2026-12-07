@@ -905,6 +905,44 @@
    "bibtex": "@article{bechtle2026shapes,\n  title         = {Shapes are not enough: {CONSERVAttack} and its use for finding vulnerabilities and uncertainties in machine learning applications},\n  author        = {Bechtle, Philip and Flek, Lucie and Jung, Philipp Alexander and Karimi, Akbar and Saala, Timo and Schmidt, Alexander and Schott, Matthias and Soldin, Philipp and Wiebusch, Christopher and Willemsen, Ulrich},\n  journal       = {The European Physical Journal C},\n  volume        = {86},\n  number        = {10},\n  pages         = {1172},\n  year          = {2026},\n  month         = oct,\n  doi           = {10.1140/epjc/s10052-026-16351-2},\n  url           = {https://doi.org/10.1140/epjc/s10052-026-16351-2},\n  eprint        = {2603.13970},\n  archivePrefix = {arXiv},\n  keywords      = {robustness, science},\n}"
   },
   {
+   "key": "flek2026uncovering",
+   "type": "article",
+   "category": "journal",
+   "year": 2026,
+   "month": 10,
+   "title": "Uncovering Hidden Systematics in Neural Network Models for High Energy Physics",
+   "authors": [
+    "Lucie Flek",
+    "Philipp Alexander Jung",
+    "Akbar Karimi",
+    "Timo Saala",
+    "Alexander Schmidt",
+    "Matthias Schott",
+    "Philipp Soldin",
+    "Christopher Wiebusch",
+    "Ulrich Willemsen"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "lucie-flek",
+    "akbar-karimi"
+   ],
+   "venue": "Journal of Physics G: Nuclear and Particle Physics",
+   "venueShort": "J. Phys. G",
+   "keywords": [
+    "robustness",
+    "science"
+   ],
+   "links": {
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6471/aea9b2",
+    "doi": "https://doi.org/10.1088/1361-6471/aea9b2",
+    "arxiv": "https://arxiv.org/abs/2605.07470"
+   },
+   "note": "",
+   "bibtex": "@article{flek2026uncovering,\n  title         = {Uncovering Hidden Systematics in Neural Network Models for High Energy Physics},\n  author        = {Flek, Lucie and Jung, Philipp Alexander and Karimi, Akbar and Saala, Timo and Schmidt, Alexander and Schott, Matthias and Soldin, Philipp and Wiebusch, Christopher and Willemsen, Ulrich},\n  journal       = {Journal of Physics G: Nuclear and Particle Physics},\n  volume        = {53},\n  number        = {10},\n  pages         = {105003},\n  year          = {2026},\n  month         = oct,\n  publisher     = {IOP Publishing},\n  doi           = {10.1088/1361-6471/aea9b2},\n  url           = {https://iopscience.iop.org/article/10.1088/1361-6471/aea9b2},\n  eprint        = {2605.07470},\n  archivePrefix = {arXiv},\n  keywords      = {robustness, science},\n}"
+  },
+  {
    "key": "jorgenvag2026reinforcement",
    "type": "inproceedings",
    "category": "conference",
@@ -2203,42 +2241,6 @@
    "bibtex": "@article{flek2026minifool,\n  title    = {{MiniFool}: Physics-Constraint-Aware Minimizer-Based Adversarial Attacks in Deep Neural Networks},\n  author   = {Flek, Lucie and Janik, Oliver and Jung, Philipp Alexander and Karimi, Akbar and Saala, Timo and Schmidt, Alexander and Schott, Matthias and Soldin, Philipp and Thiesmeyer, Matthias and Wiebusch, Christopher and Willemsen, Ulrich},\n  journal  = {The European Physical Journal C},\n  volume   = {86},\n  number   = {6},\n  pages    = {641},\n  year     = {2026},\n  doi      = {10.1140/epjc/s10052-026-15773-2},\n  keywords = {robustness, science},\n}"
   },
   {
-   "key": "flek2026uncovering",
-   "type": "article",
-   "category": "journal",
-   "year": 2026,
-   "month": 0,
-   "title": "Uncovering Hidden Systematics in Neural Network Models for High Energy Physics",
-   "authors": [
-    "Lucie Flek",
-    "Philipp Alexander Jung",
-    "Akbar Karimi",
-    "Timo Saala",
-    "Alexander Schmidt",
-    "Matthias Schott",
-    "Philipp Soldin",
-    "Christopher Wiebusch",
-    "Ulrich Willemsen"
-   ],
-   "editors": [],
-   "labAuthors": [],
-   "members": [
-    "lucie-flek",
-    "akbar-karimi"
-   ],
-   "venue": "Journal of Physics G: Nuclear and Particle Physics",
-   "venueShort": "J. Phys. G",
-   "keywords": [
-    "robustness",
-    "science"
-   ],
-   "links": {
-    "arxiv": "https://arxiv.org/abs/2605.07470"
-   },
-   "note": "",
-   "bibtex": "@article{flek2026uncovering,\n  title         = {Uncovering Hidden Systematics in Neural Network Models for High Energy Physics},\n  author        = {Flek, Lucie and Jung, Philipp Alexander and Karimi, Akbar and Saala, Timo and Schmidt, Alexander and Schott, Matthias and Soldin, Philipp and Wiebusch, Christopher and Willemsen, Ulrich},\n  journal       = {Journal of Physics G: Nuclear and Particle Physics},\n  year          = {2026},\n  eprint        = {2605.07470},\n  archivePrefix = {arXiv},\n  keywords      = {robustness, science},\n}"
-  },
-  {
    "key": "kurz2026limitations",
    "type": "article",
    "category": "journal",
@@ -2399,9 +2401,12 @@
     "language-models",
     "science"
    ],
-   "links": {},
+   "links": {
+    "url": "https://doi.org/10.14428/esann/2026.es2026-372",
+    "doi": "https://doi.org/10.14428/esann/2026.es2026-372"
+   },
    "note": "",
-   "bibtex": "@inproceedings{steinigen2026code,\n  title     = {Code-Guided Reasoning in Vision-Language Models for Complex Diagram Understanding},\n  author    = {Steinigen, Daniel and Flek, Lucie and Houben, Sebastian},\n  booktitle = {Proceedings of the European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning (ESANN)},\n  year      = {2026},\n  keywords  = {reasoning, language-models, science},\n}"
+   "bibtex": "@inproceedings{steinigen2026code,\n  title     = {Code-Guided Reasoning in Vision-Language Models for Complex Diagram Understanding},\n  author    = {Steinigen, Daniel and Flek, Lucie and Houben, Sebastian},\n  booktitle = {Proceedings of the European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning (ESANN)},\n  pages     = {93--98},\n  year      = {2026},\n  publisher = {Ciaco - i6doc.com},\n  doi       = {10.14428/esann/2026.es2026-372},\n  url       = {https://doi.org/10.14428/esann/2026.es2026-372},\n  keywords  = {reasoning, language-models, science},\n}"
   },
   {
    "key": "rawat2025encoder",
