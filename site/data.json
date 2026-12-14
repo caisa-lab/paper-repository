@@ -1,5 +1,5 @@
 {
- "count": 133,
+ "count": 137,
  "topics": {
   "alignment": "AI alignment & safety",
   "robustness": "Robustness & evaluation",
@@ -801,6 +801,37 @@
  ],
  "publications": [
   {
+   "key": "correa2026evidencequest",
+   "type": "misc",
+   "category": "preprint",
+   "year": 2026,
+   "month": 12,
+   "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+   "authors": [
+    "Nicholas Kluge Corrêa",
+    "Anna Höpfner",
+    "Aniket Sen"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "nicholas-kluge-correa"
+   ],
+   "venue": "arXiv",
+   "venueShort": "arXiv",
+   "keywords": [
+    "agents",
+    "robustness",
+    "multilingual"
+   ],
+   "links": {
+    "url": "https://arxiv.org/abs/2612.16826",
+    "arxiv": "https://arxiv.org/abs/2612.16826"
+   },
+   "note": "",
+   "bibtex": "@misc{correa2026evidencequest,\n  title         = {{EvidenceQuest}: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents},\n  author        = {Corrêa, Nicholas Kluge and Höpfner, Anna and Sen, Aniket},\n  year          = {2026},\n  month         = dec,\n  url           = {https://arxiv.org/abs/2612.16826},\n  eprint        = {2612.16826},\n  archivePrefix = {arXiv},\n  keywords      = {agents, robustness, multilingual},\n}"
+  },
+  {
    "key": "bucur2026reconfigured",
    "type": "article",
    "category": "journal",
@@ -875,6 +906,44 @@
    },
    "note": "Preprint: Research Square, doi 10.21203/rs.3.rs-10825548/v1",
    "bibtex": "@article{lechner2026rheumbench,\n  title    = {{RheumBench}: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology},\n  author   = {Lechner, Fabian and Bamberger, Jonathan and Kremer, Phillip and Richter, Jutta and Schneider, Matthias and Kiltz, Uta and Kuhn, Sebastian and Flek, Lucie and Klemm, Philipp and Hueber, Axel J. and Krusche, Martin and Labinsky, Hannah and Knitza, Johannes},\n  journal  = {Journal of Medical Systems},\n  volume   = {50},\n  number   = {1},\n  pages    = {166},\n  year     = {2026},\n  month    = nov,\n  doi      = {10.1007/s10916-026-02493-z},\n  url      = {https://link.springer.com/article/10.1007/s10916-026-02493-z},\n  note     = {Preprint: Research Square, doi 10.21203/rs.3.rs-10825548/v1},\n  keywords = {health, robustness},\n}"
+  },
+  {
+   "key": "wooldridge2026ai",
+   "type": "techreport",
+   "category": "report",
+   "year": 2026,
+   "month": 11,
+   "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+   "authors": [
+    "Michael Wooldridge",
+    "Peter Asaro",
+    "Lucie Flek",
+    "Iryna Gurevych",
+    "Sara Hooker",
+    "Gina Neff",
+    "Peter Norvig",
+    "Raymond Perrault",
+    "Iyad Rahwan",
+    "Samantha Shorey",
+    "Toby Walsh",
+    "Luke Zettlemoyer"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "lucie-flek"
+   ],
+   "venue": "Stanford University",
+   "venueShort": "AI100",
+   "keywords": [
+    "ethics"
+   ],
+   "links": {
+    "url": "https://arxiv.org/abs/2612.15820",
+    "arxiv": "https://arxiv.org/abs/2612.15820"
+   },
+   "note": "",
+   "bibtex": "@techreport{wooldridge2026ai,\n  title         = {{AI} Goes Mainstream: The Scaling Era and the Rise of Generative {AI}},\n  author        = {Wooldridge, Michael and Asaro, Peter and Flek, Lucie and Gurevych, Iryna and Hooker, Sara and Neff, Gina and Norvig, Peter and Perrault, Raymond and Rahwan, Iyad and Shorey, Samantha and Walsh, Toby and Zettlemoyer, Luke},\n  year          = {2026},\n  month         = nov,\n  institution   = {Stanford University},\n  url           = {https://arxiv.org/abs/2612.15820},\n  eprint        = {2612.15820},\n  archivePrefix = {arXiv},\n  abbr          = {AI100},\n  keywords      = {ethics},\n  type          = {One Hundred Year Study on Artificial Intelligence ({AI100}) 2026 Study Panel Report},\n}"
   },
   {
    "key": "bechtle2026shapes",
@@ -992,6 +1061,42 @@
    "bibtex": "@inproceedings{jorgenvag2026reinforcement,\n  title         = {Reinforcement Learning Can Amplify Emergent Misalignment from Harmless Rewards},\n  author        = {Jørgenvåg, Magnus and Kaczér, David and Ruttert, Lasse and Gülhan, Marvin and Flek, Lucie and Mai, Florian},\n  booktitle     = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages         = {48888--48926},\n  year          = {2026},\n  month         = oct,\n  address       = {Budapest, Hungary},\n  publisher     = {Association for Computational Linguistics},\n  doi           = {10.18653/2026.emnlp-main.2151},\n  url           = {https://aclanthology.org/2026.emnlp-main.2151/},\n  eprint        = {2605.31328},\n  archivePrefix = {arXiv},\n  abbr          = {EMNLP},\n  keywords      = {alignment},\n}"
   },
   {
+   "key": "koupaei2026llm",
+   "type": "inproceedings",
+   "category": "conference",
+   "year": 2026,
+   "month": 10,
+   "title": "Are LLM Judges Language-Neutral? A Cross-Lingual Meta-Evaluation on Multilingual Summarization",
+   "authors": [
+    "Mohammaderfan Koupaei",
+    "Amir Esmaeili",
+    "Mahshid Khanali",
+    "Florian Mai",
+    "Patrícia Schmidtová"
+   ],
+   "editors": [
+    "Guanyi Chen",
+    "Laura Perez-Beltrachini",
+    "Emiel van Miltenburg"
+   ],
+   "labAuthors": [],
+   "members": [
+    "florian-mai"
+   ],
+   "venue": "Proceedings of the 19th International Natural Language Generation Conference: Long Papers",
+   "venueShort": "INLG",
+   "keywords": [
+    "robustness",
+    "multilingual",
+    "generation"
+   ],
+   "links": {
+    "url": "https://aclanthology.org/2026.inlg-long.59/"
+   },
+   "note": "",
+   "bibtex": "@inproceedings{koupaei2026llm,\n  title     = {Are {LLM} Judges Language-Neutral? A Cross-Lingual Meta-Evaluation on Multilingual Summarization},\n  author    = {Koupaei, Mohammaderfan and Esmaeili, Amir and Khanali, Mahshid and Mai, Florian and Schmidtová, Patrícia},\n  editor    = {Chen, Guanyi and Perez-Beltrachini, Laura and van Miltenburg, Emiel},\n  booktitle = {Proceedings of the 19th International Natural Language Generation Conference: Long Papers},\n  pages     = {1036--1054},\n  year      = {2026},\n  month     = oct,\n  address   = {Utrecht, The Netherlands},\n  publisher = {Association for Computational Linguistics},\n  url       = {https://aclanthology.org/2026.inlg-long.59/},\n  keywords  = {robustness, multilingual, generation},\n}"
+  },
+  {
    "key": "mai2026contextlift",
    "type": "misc",
    "category": "preprint",
@@ -1084,6 +1189,41 @@
    },
    "note": "Non-archival",
    "bibtex": "@inproceedings{saala2026measures,\n  title     = {When Measures Become Targets: Construct Validity Failures in Uncertainty-Based Hallucination Detection},\n  author    = {Saala, Timo and Flek, Lucie},\n  booktitle = {Third Workshop on Uncertainty-Aware {NLP} ({UncertaiNLP} 2026) at {EMNLP} 2026},\n  year      = {2026},\n  month     = oct,\n  url       = {https://openreview.net/forum?id=8jPa3nfKLL},\n  note      = {Non-archival},\n  category  = {workshop},\n  keywords  = {robustness},\n}"
+  },
+  {
+   "key": "semenikhin2026cap",
+   "type": "inproceedings",
+   "category": "conference",
+   "year": 2026,
+   "month": 10,
+   "title": "CAP: Contrastive Activation Patching for Locating, Comparing, and Steering Neurons in Multilingual LLMs",
+   "authors": [
+    "Aleksandr Semenikhin",
+    "Markus Frey",
+    "Ondřej Dušek",
+    "Lucie Flek",
+    "Patrícia Schmidtová"
+   ],
+   "editors": [
+    "Guanyi Chen",
+    "Laura Perez-Beltrachini",
+    "Emiel van Miltenburg"
+   ],
+   "labAuthors": [],
+   "members": [
+    "lucie-flek"
+   ],
+   "venue": "Proceedings of the 19th International Natural Language Generation Conference: System Demonstrations",
+   "venueShort": "INLG",
+   "keywords": [
+    "multilingual",
+    "language-models"
+   ],
+   "links": {
+    "url": "https://aclanthology.org/2026.inlg-demo.1/"
+   },
+   "note": "",
+   "bibtex": "@inproceedings{semenikhin2026cap,\n  title     = {{CAP}: Contrastive Activation Patching for Locating, Comparing, and Steering Neurons in Multilingual {LLMs}},\n  author    = {Semenikhin, Aleksandr and Frey, Markus and Dušek, Ondřej and Flek, Lucie and Schmidtová, Patrícia},\n  editor    = {Chen, Guanyi and Perez-Beltrachini, Laura and van Miltenburg, Emiel},\n  booktitle = {Proceedings of the 19th International Natural Language Generation Conference: System Demonstrations},\n  pages     = {1--3},\n  year      = {2026},\n  month     = oct,\n  address   = {Utrecht, The Netherlands},\n  publisher = {Association for Computational Linguistics},\n  url       = {https://aclanthology.org/2026.inlg-demo.1/},\n  keywords  = {multilingual, language-models},\n}"
   },
   {
    "key": "vetter2026data",
