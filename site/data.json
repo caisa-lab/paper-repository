@@ -1,5 +1,5 @@
 {
- "count": 137,
+ "count": 138,
  "topics": {
   "alignment": "AI alignment & safety",
   "robustness": "Robustness & evaluation",
@@ -830,6 +830,37 @@
    },
    "note": "",
    "bibtex": "@misc{correa2026evidencequest,\n  title         = {{EvidenceQuest}: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents},\n  author        = {Corrêa, Nicholas Kluge and Höpfner, Anna and Sen, Aniket},\n  year          = {2026},\n  month         = dec,\n  url           = {https://arxiv.org/abs/2612.16826},\n  eprint        = {2612.16826},\n  archivePrefix = {arXiv},\n  keywords      = {agents, robustness, multilingual},\n}"
+  },
+  {
+   "key": "moody2026loki",
+   "type": "misc",
+   "category": "preprint",
+   "year": 2026,
+   "month": 12,
+   "title": "LOKI: Debate Network Safety via Local Kernels",
+   "authors": [
+    "Merijn Moody",
+    "Hak Hyun Kim",
+    "Hatem Elshatlawy",
+    "Łukasz Karwacki"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "lukasz-karwacki"
+   ],
+   "venue": "arXiv",
+   "venueShort": "arXiv",
+   "keywords": [
+    "alignment",
+    "agents"
+   ],
+   "links": {
+    "url": "https://arxiv.org/abs/2612.28226",
+    "arxiv": "https://arxiv.org/abs/2612.28226"
+   },
+   "note": "",
+   "bibtex": "@misc{moody2026loki,\n  title         = {{LOKI}: Debate Network Safety via Local Kernels},\n  author        = {Moody, Merijn and Kim, Hak Hyun and Elshatlawy, Hatem and Karwacki, Łukasz},\n  year          = {2026},\n  month         = dec,\n  url           = {https://arxiv.org/abs/2612.28226},\n  eprint        = {2612.28226},\n  archivePrefix = {arXiv},\n  keywords      = {alignment, agents},\n}"
   },
   {
    "key": "bucur2026reconfigured",
