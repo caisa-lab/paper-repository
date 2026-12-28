@@ -1,5 +1,5 @@
 {
- "count": 138,
+ "count": 139,
  "topics": {
   "alignment": "AI alignment & safety",
   "robustness": "Robustness & evaluation",
@@ -939,6 +939,36 @@
    "bibtex": "@article{lechner2026rheumbench,\n  title    = {{RheumBench}: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology},\n  author   = {Lechner, Fabian and Bamberger, Jonathan and Kremer, Phillip and Richter, Jutta and Schneider, Matthias and Kiltz, Uta and Kuhn, Sebastian and Flek, Lucie and Klemm, Philipp and Hueber, Axel J. and Krusche, Martin and Labinsky, Hannah and Knitza, Johannes},\n  journal  = {Journal of Medical Systems},\n  volume   = {50},\n  number   = {1},\n  pages    = {166},\n  year     = {2026},\n  month    = nov,\n  doi      = {10.1007/s10916-026-02493-z},\n  url      = {https://link.springer.com/article/10.1007/s10916-026-02493-z},\n  note     = {Preprint: Research Square, doi 10.21203/rs.3.rs-10825548/v1},\n  keywords = {health, robustness},\n}"
   },
   {
+   "key": "steinigen2026sparl",
+   "type": "inproceedings",
+   "category": "conference",
+   "year": 2026,
+   "month": 11,
+   "title": "SpaRL: Reinforcing Spatial Layout in Language Models for Structured Diagram Generation",
+   "authors": [
+    "Daniel Steinigen",
+    "Lucie Flek",
+    "Sebastian Houben"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "lucie-flek"
+   ],
+   "venue": "2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)",
+   "venueShort": "ICTAI",
+   "keywords": [
+    "generation",
+    "language-models"
+   ],
+   "links": {
+    "url": "https://doi.org/10.1109/ictai70596.2026.00125",
+    "doi": "https://doi.org/10.1109/ictai70596.2026.00125"
+   },
+   "note": "",
+   "bibtex": "@inproceedings{steinigen2026sparl,\n  title     = {{SpaRL}: Reinforcing Spatial Layout in Language Models for Structured Diagram Generation},\n  author    = {Steinigen, Daniel and Flek, Lucie and Houben, Sebastian},\n  booktitle = {2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)},\n  pages     = {872--879},\n  year      = {2026},\n  month     = nov,\n  address   = {Boca Raton, FL, USA},\n  publisher = {IEEE},\n  doi       = {10.1109/ictai70596.2026.00125},\n  url       = {https://doi.org/10.1109/ictai70596.2026.00125},\n  abbr      = {ICTAI},\n  keywords  = {generation, language-models},\n}"
+  },
+  {
    "key": "wooldridge2026ai",
    "type": "techreport",
    "category": "report",
@@ -1156,6 +1186,37 @@
    },
    "note": "",
    "bibtex": "@misc{mai2026contextlift,\n  title         = {{ContextLift}: Breaking the Spurious Correlation Behind Conditional Emergent Misalignment},\n  author        = {Mai, Florian and Kaczér, David},\n  year          = {2026},\n  month         = oct,\n  url           = {https://arxiv.org/abs/2610.21633},\n  eprint        = {2610.21633},\n  archivePrefix = {arXiv},\n  keywords      = {alignment, robustness},\n}"
+  },
+  {
+   "key": "moustafa2026beyond",
+   "type": "article",
+   "category": "journal",
+   "year": 2026,
+   "month": 10,
+   "title": "Beyond Liars' Bench: The Impact of Lie Typology, Depth, and Sparsity on Deception Detection in LLMs",
+   "authors": [
+    "Amr Moustafa",
+    "Max Feser",
+    "Florian Mai"
+   ],
+   "editors": [],
+   "labAuthors": [],
+   "members": [
+    "amr-moustafa",
+    "max-feser",
+    "florian-mai"
+   ],
+   "venue": "AI Transparency Journal",
+   "venueShort": "AITJ",
+   "keywords": [
+    "alignment"
+   ],
+   "links": {
+    "url": "https://aitj.org/index.php/journal/article/view/13",
+    "doi": "https://doi.org/10.85823/vkc8-da29"
+   },
+   "note": "Also presented at the AI Transparency Conference",
+   "bibtex": "@article{moustafa2026beyond,\n  title    = {Beyond Liars' Bench: The Impact of Lie Typology, Depth, and Sparsity on Deception Detection in {LLMs}},\n  author   = {Moustafa, Amr and Feser, Max and Mai, Florian},\n  journal  = {AI Transparency Journal},\n  volume   = {1},\n  number   = {1},\n  pages    = {213--222},\n  year     = {2026},\n  month    = oct,\n  doi      = {10.85823/vkc8-da29},\n  url      = {https://aitj.org/index.php/journal/article/view/13},\n  note     = {Also presented at the AI Transparency Conference},\n  abbr     = {AITJ},\n  keywords = {alignment},\n}"
   },
   {
    "key": "nie2026value",
@@ -1694,36 +1755,6 @@
    "bibtex": "@inproceedings{sadirijavadi2026aric,\n  title     = {{ARIC}: A Cognitive Framework for Explanatory Narrative Evaluation in Conversational Information Seeking Systems},\n  author    = {Sadiri Javadi, Vahid and Naseer, Sadia and Ather, Ali and Flek, Lucie and Trippas, Johanne R.},\n  booktitle = {Proceedings of the 2026 International ACM SIGIR Conference on Innovative Concepts and Theories in Information Retrieval (ICTIR)},\n  year      = {2026},\n  month     = jul,\n  address   = {Melbourne, Australia},\n  publisher = {ACM},\n  doi       = {10.1145/3805713.3820401},\n  keywords  = {robustness, dialogue},\n}"
   },
   {
-   "key": "moustafa2026beyond",
-   "type": "article",
-   "category": "journal",
-   "year": 2026,
-   "month": 6,
-   "title": "Beyond Liars' Bench: The Impact of Lie Typology, Depth, and Sparsity on Deception Detection in LLMs",
-   "authors": [
-    "Amr Moustafa",
-    "Max Feser",
-    "Florian Mai"
-   ],
-   "editors": [],
-   "labAuthors": [],
-   "members": [
-    "amr-moustafa",
-    "max-feser",
-    "florian-mai"
-   ],
-   "venue": "AI Transparency Journal",
-   "venueShort": "AITJ",
-   "keywords": [
-    "alignment"
-   ],
-   "links": {
-    "url": "https://mai-alignment.github.io/assets/pdf/lie_detection.pdf"
-   },
-   "note": "Presented at the AI Transparency Conference; forthcoming in the first edition of the AI Transparency Journal",
-   "bibtex": "@article{moustafa2026beyond,\n  title    = {Beyond Liars' Bench: The Impact of Lie Typology, Depth, and Sparsity on Deception Detection in {LLMs}},\n  author   = {Moustafa, Amr and Feser, Max and Mai, Florian},\n  journal  = {AI Transparency Journal},\n  year     = {2026},\n  month    = jun,\n  url      = {https://mai-alignment.github.io/assets/pdf/lie_detection.pdf},\n  note     = {Presented at the AI Transparency Conference; forthcoming in the first edition of the AI Transparency Journal},\n  abbr     = {AITJ},\n  keywords = {alignment},\n}"
-  },
-  {
    "key": "bystrich2026llm",
    "type": "inproceedings",
    "category": "workshop",
@@ -2218,10 +2249,12 @@
     "ethics"
    ],
    "links": {
+    "url": "https://ojs.aaai.org/index.php/IASEAI/article/view/43021",
+    "doi": "https://doi.org/10.1609/iaseai.v2i1.43021",
     "arxiv": "https://arxiv.org/abs/2510.11235"
    },
    "note": "",
-   "bibtex": "@inproceedings{dung2026ai,\n  title         = {AI Alignment Strategies from a Risk Perspective: Independent Alignment Mechanisms or Shared Failures?},\n  author        = {Dung, Leonard and Mai, Florian},\n  booktitle     = {Proceedings of the IASEAI Conference (IASEAI'26)},\n  volume        = {2},\n  number        = {1},\n  pages         = {148--161},\n  year          = {2026},\n  month         = feb,\n  address       = {Paris, France},\n  eprint        = {2510.11235},\n  archivePrefix = {arXiv},\n  abbr          = {IASEAI},\n  keywords      = {alignment, robustness, ethics},\n}"
+   "bibtex": "@inproceedings{dung2026ai,\n  title         = {AI Alignment Strategies from a Risk Perspective: Independent Alignment Mechanisms or Shared Failures?},\n  author        = {Dung, Leonard and Mai, Florian},\n  booktitle     = {Proceedings of the IASEAI Conference (IASEAI'26)},\n  volume        = {2},\n  number        = {1},\n  pages         = {148--161},\n  year          = {2026},\n  month         = feb,\n  address       = {Paris, France},\n  publisher     = {Association for the Advancement of Artificial Intelligence},\n  doi           = {10.1609/iaseai.v2i1.43021},\n  url           = {https://ojs.aaai.org/index.php/IASEAI/article/view/43021},\n  eprint        = {2510.11235},\n  archivePrefix = {arXiv},\n  abbr          = {IASEAI},\n  keywords      = {alignment, robustness, ethics},\n}"
   },
   {
    "key": "nickel2026understanding",
@@ -2515,11 +2548,11 @@
     "personalization"
    ],
    "links": {
-    "url": "https://openreview.net/forum?id=dyooGJcKJg",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7be86db6ef1209cf97a418758101fa7c-Abstract-Conference.html",
     "arxiv": "https://arxiv.org/abs/2602.08716"
    },
    "note": "",
-   "bibtex": "@inproceedings{nie2026perspectra,\n  title         = {{PerSpectra}: A Scalable and Configurable Pluralist Benchmark of Perspectives from Arguments},\n  author        = {Nie, Shangrui and Omoomi, Kian and Flek, Lucie and Zhao, Zhixue and Welch, Charles},\n  booktitle     = {The Fourteenth International Conference on Learning Representations (ICLR)},\n  year          = {2026},\n  url           = {https://openreview.net/forum?id=dyooGJcKJg},\n  eprint        = {2602.08716},\n  archivePrefix = {arXiv},\n  keywords      = {robustness, personalization},\n}"
+   "bibtex": "@inproceedings{nie2026perspectra,\n  title         = {{PerSpectra}: A Scalable and Configurable Pluralist Benchmark of Perspectives from Arguments},\n  author        = {Nie, Shangrui and Omoomi, Kian and Flek, Lucie and Zhao, Zhixue and Welch, Charles},\n  booktitle     = {The Fourteenth International Conference on Learning Representations (ICLR)},\n  pages         = {76593--76607},\n  year          = {2026},\n  url           = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/7be86db6ef1209cf97a418758101fa7c-Abstract-Conference.html},\n  eprint        = {2602.08716},\n  archivePrefix = {arXiv},\n  keywords      = {robustness, personalization},\n}"
   },
   {
    "key": "saala2026colliding",
